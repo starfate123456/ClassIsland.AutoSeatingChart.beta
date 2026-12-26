@@ -1,0 +1,558 @@
+{
+  "SchemaVersion": 1,
+  "Scope": "default",
+  "Rows": 6,
+  "Cols": 8,
+  "PanelPercent": 96,
+  "UnavailableSeats": [],
+  "Students": [
+    {
+      "Id": "76d97571-8c0a-4387-acd9-01756a073f7b",
+      "Name": "\u6797\u590F",
+      "Number": null
+    },
+    {
+      "Id": "6054ec09-22f7-406c-8271-ebcb54c953ef",
+      "Name": "\u9648\u661F\u5B87",
+      "Number": null
+    },
+    {
+      "Id": "33fa917c-4a98-4a32-badb-d9c61a722add",
+      "Name": "\u5218\u7545",
+      "Number": null
+    },
+    {
+      "Id": "e4f765e8-0741-4768-b53e-f3d5287ac1b6",
+      "Name": "\u4F55\u5DDD",
+      "Number": null
+    },
+    {
+      "Id": "e0038dde-3296-49ad-8477-7aafdc1fd07d",
+      "Name": "\u590F\u79BE",
+      "Number": null
+    },
+    {
+      "Id": "483ab9de-d7ff-479a-8069-07ade7b2d290",
+      "Name": "\u8463\u7487",
+      "Number": null
+    },
+    {
+      "Id": "6cc14a2b-131b-4ad5-b793-36e37a9b419b",
+      "Name": "\u94B1\u660E",
+      "Number": null
+    },
+    {
+      "Id": "d15b0773-586e-45e9-82d5-15b8026fec2b",
+      "Name": "\u9648\u7136",
+      "Number": null
+    },
+    {
+      "Id": "ee354beb-dfa2-46a2-bea7-e935d23ee121",
+      "Name": "\u82CF\u6F84",
+      "Number": null
+    },
+    {
+      "Id": "71c73315-25e7-4931-b2ef-e81ceb895b4e",
+      "Name": "\u5468\u4E91",
+      "Number": null
+    },
+    {
+      "Id": "4e209c7b-b703-4b0c-bf95-e3a7bcfff2c7",
+      "Name": "\u8D75\u53EF",
+      "Number": null
+    },
+    {
+      "Id": "c2be741d-b9d2-404d-9b6e-0eb6ef46428c",
+      "Name": "\u8C22\u5B89",
+      "Number": null
+    },
+    {
+      "Id": "716fcd39-d8ed-462d-95e9-3f782c12487f",
+      "Name": "\u848B\u5B81",
+      "Number": null
+    },
+    {
+      "Id": "525de798-9913-4d52-bac8-fb48ab941b8c",
+      "Name": "\u7F57\u6674",
+      "Number": null
+    },
+    {
+      "Id": "31f39e89-640a-4919-a1e2-9bce33c7d7b3",
+      "Name": "\u987E\u73C2",
+      "Number": null
+    },
+    {
+      "Id": "a09cdaf2-22b4-4c6a-97e7-23732116b71a",
+      "Name": "\u5434\u94ED",
+      "Number": null
+    },
+    {
+      "Id": "0f1ed274-47ef-46e7-bdff-1a21aa3274e0",
+      "Name": "\u674E\u5F64",
+      "Number": null
+    },
+    {
+      "Id": "c2b5a290-30e4-4a26-9606-8052b2b7744a",
+      "Name": "\u738B\u535A",
+      "Number": null
+    },
+    {
+      "Id": "92404014-acc2-4b61-a3b8-9f71235780ec",
+      "Name": "\u8BB8\u8BFA",
+      "Number": null
+    },
+    {
+      "Id": "b3317f8c-c464-40d5-bc79-228e915c2e9b",
+      "Name": "\u6881\u8FB0",
+      "Number": null
+    },
+    {
+      "Id": "a995b332-fc52-498b-88bb-b59f57aea899",
+      "Name": "\u53F6\u7476",
+      "Number": null
+    },
+    {
+      "Id": "3d865214-ecf7-445a-8bba-5d6374437555",
+      "Name": "\u7A0B\u54F2",
+      "Number": null
+    },
+    {
+      "Id": "b1c05ae0-94a7-4174-8055-dda7b15e3449",
+      "Name": "\u6C5F\u5E06",
+      "Number": null
+    },
+    {
+      "Id": "b7bcafab-31b0-4488-a5e1-cb1201a57202",
+      "Name": "\u5B59\u60A6",
+      "Number": null
+    },
+    {
+      "Id": "7f951873-854b-4d2a-a1fe-22bc3c1dabdc",
+      "Name": "\u5510\u6C90",
+      "Number": null
+    },
+    {
+      "Id": "8e5004c2-97cd-442f-bd4a-9e9c3a805219",
+      "Name": "\u80E1\u8D8A",
+      "Number": null
+    },
+    {
+      "Id": "a46ae13e-4673-4e40-a5b7-9d2831e51d65",
+      "Name": "\u6C88\u661F",
+      "Number": null
+    },
+    {
+      "Id": "90a70dda-caee-4156-a522-8c6d4b9fe8b4",
+      "Name": "\u6768\u6DB5",
+      "Number": null
+    },
+    {
+      "Id": "551795d6-4815-4b91-a2ad-1ce4e169b596",
+      "Name": "\u51AF\u6F47",
+      "Number": null
+    },
+    {
+      "Id": "208d254b-82c4-4d2f-ae08-f7aa128e1594",
+      "Name": "\u9EC4\u695A",
+      "Number": null
+    },
+    {
+      "Id": "a38ad835-a724-4886-996f-2859214b7314",
+      "Name": "\u949F\u6797",
+      "Number": null
+    },
+    {
+      "Id": "d2fa5426-9d6d-4bfa-a2bf-98eb1f308334",
+      "Name": "\u8521\u8BED",
+      "Number": null
+    },
+    {
+      "Id": "90379446-b33d-43c3-8a62-ae3a64651a2b",
+      "Name": "\u6731\u6668",
+      "Number": null
+    },
+    {
+      "Id": "9d132b07-44b2-4cc9-aa46-5107986d0ff9",
+      "Name": "\u675C\u6D0B",
+      "Number": null
+    },
+    {
+      "Id": "b3f91da5-a8c2-4ee2-86a6-713a2074a89d",
+      "Name": "\u90B5\u6B23",
+      "Number": null
+    },
+    {
+      "Id": "888168f7-1b85-48f1-883d-6e3b299fe50e",
+      "Name": "\u6F58\u5CB3",
+      "Number": null
+    },
+    {
+      "Id": "addb9378-38dd-4529-a100-1f8c851b4263",
+      "Name": "\u7530\u5609",
+      "Number": null
+    },
+    {
+      "Id": "da2d47b1-1c0c-4f1e-9d3f-fa99b5edb84d",
+      "Name": "\u9646\u9065",
+      "Number": null
+    },
+    {
+      "Id": "b6dd44ca-d90d-4364-a365-a4c8a34a0359",
+      "Name": "\u97E9\u65ED",
+      "Number": null
+    },
+    {
+      "Id": "4050e2ca-7e56-491e-bff1-bd29e7ef5c02",
+      "Name": "\u5F20\u6F9C",
+      "Number": null
+    },
+    {
+      "Id": "cffdaf65-b637-42bf-921f-591eaf09689f",
+      "Name": "\u8881\u827E",
+      "Number": null
+    },
+    {
+      "Id": "c2b08e29-c120-4316-8a12-9ddb5f93ea11",
+      "Name": "\u80E1\u742A",
+      "Number": null
+    },
+    {
+      "Id": "1d3bde2e-6706-4f02-8a40-a86b6f35b696",
+      "Name": "\u7F57\u6717",
+      "Number": null
+    },
+    {
+      "Id": "96377ed5-cebe-47c9-a95e-411158fce438",
+      "Name": "\u6768\u96E8",
+      "Number": null
+    },
+    {
+      "Id": "3e95749d-3874-4457-9d55-6bd3679dd2ad",
+      "Name": "\u6B27\u9633\u660E\u6708",
+      "Number": null
+    }
+  ],
+  "CurrentPlan": {
+    "Id": "756dbbb5-d604-4aa6-a4d5-497e6a94473e",
+    "Name": "\u540D\u5355\u987A\u5E8F",
+    "CreatedAt": "2026-12-13T00:41:44.7616376+08:00",
+    "Kind": "snapshot",
+    "Assignments": [
+      {
+        "Seat": {
+          "Row": 0,
+          "Col": 0
+        },
+        "StudentId": "76d97571-8c0a-4387-acd9-01756a073f7b"
+      },
+      {
+        "Seat": {
+          "Row": 0,
+          "Col": 1
+        },
+        "StudentId": "6054ec09-22f7-406c-8271-ebcb54c953ef"
+      },
+      {
+        "Seat": {
+          "Row": 0,
+          "Col": 2
+        },
+        "StudentId": "33fa917c-4a98-4a32-badb-d9c61a722add"
+      },
+      {
+        "Seat": {
+          "Row": 0,
+          "Col": 3
+        },
+        "StudentId": "e4f765e8-0741-4768-b53e-f3d5287ac1b6"
+      },
+      {
+        "Seat": {
+          "Row": 0,
+          "Col": 4
+        },
+        "StudentId": "e0038dde-3296-49ad-8477-7aafdc1fd07d"
+      },
+      {
+        "Seat": {
+          "Row": 0,
+          "Col": 5
+        },
+        "StudentId": "483ab9de-d7ff-479a-8069-07ade7b2d290"
+      },
+      {
+        "Seat": {
+          "Row": 0,
+          "Col": 6
+        },
+        "StudentId": "6cc14a2b-131b-4ad5-b793-36e37a9b419b"
+      },
+      {
+        "Seat": {
+          "Row": 0,
+          "Col": 7
+        },
+        "StudentId": "d15b0773-586e-45e9-82d5-15b8026fec2b"
+      },
+      {
+        "Seat": {
+          "Row": 1,
+          "Col": 0
+        },
+        "StudentId": "ee354beb-dfa2-46a2-bea7-e935d23ee121"
+      },
+      {
+        "Seat": {
+          "Row": 1,
+          "Col": 1
+        },
+        "StudentId": "71c73315-25e7-4931-b2ef-e81ceb895b4e"
+      },
+      {
+        "Seat": {
+          "Row": 1,
+          "Col": 2
+        },
+        "StudentId": "4e209c7b-b703-4b0c-bf95-e3a7bcfff2c7"
+      },
+      {
+        "Seat": {
+          "Row": 1,
+          "Col": 3
+        },
+        "StudentId": "c2be741d-b9d2-404d-9b6e-0eb6ef46428c"
+      },
+      {
+        "Seat": {
+          "Row": 1,
+          "Col": 4
+        },
+        "StudentId": "716fcd39-d8ed-462d-95e9-3f782c12487f"
+      },
+      {
+        "Seat": {
+          "Row": 1,
+          "Col": 5
+        },
+        "StudentId": "525de798-9913-4d52-bac8-fb48ab941b8c"
+      },
+      {
+        "Seat": {
+          "Row": 1,
+          "Col": 6
+        },
+        "StudentId": "31f39e89-640a-4919-a1e2-9bce33c7d7b3"
+      },
+      {
+        "Seat": {
+          "Row": 1,
+          "Col": 7
+        },
+        "StudentId": "a09cdaf2-22b4-4c6a-97e7-23732116b71a"
+      },
+      {
+        "Seat": {
+          "Row": 2,
+          "Col": 0
+        },
+        "StudentId": "0f1ed274-47ef-46e7-bdff-1a21aa3274e0"
+      },
+      {
+        "Seat": {
+          "Row": 2,
+          "Col": 1
+        },
+        "StudentId": "c2b5a290-30e4-4a26-9606-8052b2b7744a"
+      },
+      {
+        "Seat": {
+          "Row": 2,
+          "Col": 2
+        },
+        "StudentId": "92404014-acc2-4b61-a3b8-9f71235780ec"
+      },
+      {
+        "Seat": {
+          "Row": 2,
+          "Col": 3
+        },
+        "StudentId": "b3317f8c-c464-40d5-bc79-228e915c2e9b"
+      },
+      {
+        "Seat": {
+          "Row": 2,
+          "Col": 4
+        },
+        "StudentId": "a995b332-fc52-498b-88bb-b59f57aea899"
+      },
+      {
+        "Seat": {
+          "Row": 2,
+          "Col": 5
+        },
+        "StudentId": "3d865214-ecf7-445a-8bba-5d6374437555"
+      },
+      {
+        "Seat": {
+          "Row": 2,
+          "Col": 6
+        },
+        "StudentId": "b1c05ae0-94a7-4174-8055-dda7b15e3449"
+      },
+      {
+        "Seat": {
+          "Row": 2,
+          "Col": 7
+        },
+        "StudentId": "b7bcafab-31b0-4488-a5e1-cb1201a57202"
+      },
+      {
+        "Seat": {
+          "Row": 3,
+          "Col": 0
+        },
+        "StudentId": "7f951873-854b-4d2a-a1fe-22bc3c1dabdc"
+      },
+      {
+        "Seat": {
+          "Row": 3,
+          "Col": 1
+        },
+        "StudentId": "8e5004c2-97cd-442f-bd4a-9e9c3a805219"
+      },
+      {
+        "Seat": {
+          "Row": 3,
+          "Col": 2
+        },
+        "StudentId": "a46ae13e-4673-4e40-a5b7-9d2831e51d65"
+      },
+      {
+        "Seat": {
+          "Row": 3,
+          "Col": 3
+        },
+        "StudentId": "90a70dda-caee-4156-a522-8c6d4b9fe8b4"
+      },
+      {
+        "Seat": {
+          "Row": 3,
+          "Col": 4
+        },
+        "StudentId": "551795d6-4815-4b91-a2ad-1ce4e169b596"
+      },
+      {
+        "Seat": {
+          "Row": 3,
+          "Col": 5
+        },
+        "StudentId": "208d254b-82c4-4d2f-ae08-f7aa128e1594"
+      },
+      {
+        "Seat": {
+          "Row": 3,
+          "Col": 6
+        },
+        "StudentId": "a38ad835-a724-4886-996f-2859214b7314"
+      },
+      {
+        "Seat": {
+          "Row": 3,
+          "Col": 7
+        },
+        "StudentId": "d2fa5426-9d6d-4bfa-a2bf-98eb1f308334"
+      },
+      {
+        "Seat": {
+          "Row": 4,
+          "Col": 0
+        },
+        "StudentId": "90379446-b33d-43c3-8a62-ae3a64651a2b"
+      },
+      {
+        "Seat": {
+          "Row": 4,
+          "Col": 1
+        },
+        "StudentId": "9d132b07-44b2-4cc9-aa46-5107986d0ff9"
+      },
+      {
+        "Seat": {
+          "Row": 4,
+          "Col": 2
+        },
+        "StudentId": "b3f91da5-a8c2-4ee2-86a6-713a2074a89d"
+      },
+      {
+        "Seat": {
+          "Row": 4,
+          "Col": 3
+        },
+        "StudentId": "888168f7-1b85-48f1-883d-6e3b299fe50e"
+      },
+      {
+        "Seat": {
+          "Row": 4,
+          "Col": 4
+        },
+        "StudentId": "addb9378-38dd-4529-a100-1f8c851b4263"
+      },
+      {
+        "Seat": {
+          "Row": 4,
+          "Col": 5
+        },
+        "StudentId": "da2d47b1-1c0c-4f1e-9d3f-fa99b5edb84d"
+      },
+      {
+        "Seat": {
+          "Row": 4,
+          "Col": 6
+        },
+        "StudentId": "b6dd44ca-d90d-4364-a365-a4c8a34a0359"
+      },
+      {
+        "Seat": {
+          "Row": 4,
+          "Col": 7
+        },
+        "StudentId": "4050e2ca-7e56-491e-bff1-bd29e7ef5c02"
+      },
+      {
+        "Seat": {
+          "Row": 5,
+          "Col": 1
+        },
+        "StudentId": "cffdaf65-b637-42bf-921f-591eaf09689f"
+      },
+      {
+        "Seat": {
+          "Row": 5,
+          "Col": 2
+        },
+        "StudentId": "c2b08e29-c120-4316-8a12-9ddb5f93ea11"
+      },
+      {
+        "Seat": {
+          "Row": 5,
+          "Col": 3
+        },
+        "StudentId": "1d3bde2e-6706-4f02-8a40-a86b6f35b696"
+      },
+      {
+        "Seat": {
+          "Row": 5,
+          "Col": 4
+        },
+        "StudentId": "96377ed5-cebe-47c9-a95e-411158fce438"
+      },
+      {
+        "Seat": {
+          "Row": 5,
+          "Col": 5
+        },
+        "StudentId": "3e95749d-3874-4457-9d55-6bd3679dd2ad"
+      }
+    ]
+  }
+}

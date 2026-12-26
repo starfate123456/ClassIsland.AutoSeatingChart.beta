@@ -1,0 +1,58 @@
+name: Seat chart checks
+on:
+  push:
+    branches: [main, codex/optimize-autoseatingchart]
+  pull_request:
+permissions:
+  contents: read
+env:
+  DOTNET_CLI_TELEMETRY_OPTOUT: '1'
+jobs:
+  verify:
+    runs-on: windows-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '8.0.x'
+      - name: Check picker matching
+        run: dotnet run --project Tests/ReleaseChecks/ReleaseChecks.csproj -c Release
+      - name: Verify classroom and rotation models
+        shell: pwsh
+        run: ./Build/Verify.ps1 -Mode Model
+      - name: Check portable packaging with synthetic files
+        shell: pwsh
+        run: ./Tests/ReleaseChecks/CheckPackage.ps1
+      - name: Compile the plugin and check manifest and contents
+        shell: pwsh
+        run: ./Build/Publish.ps1
+      - name: Verify published checksums
+        working-directory: dist
+        shell: bash
+        run: sha256sum -c SHA256SUMS.txt
+  publish:
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    needs: verify
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Publish the verified 1.0.2 files once
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          if gh release view v1.0.2 >/dev/null 2>&1; then exit 0; fi
+          test "$(git log -1 --format=%H -- dist/AutoSeatingChart-1.0.2-Portable.zip)" = "$GITHUB_SHA"
+          (cd dist && sha256sum -c SHA256SUMS.txt)
+          gh release create v1.0.2 --target "$GITHUB_SHA" --title "自动座位表 1.0.2" \
+            --notes-file CHANGELOG.md dist/AutoSeatingChart-1.0.2-Portable.zip \
+            dist/AutoSeatingChart-1.0.2.cipx dist/SHA256SUMS.txt
