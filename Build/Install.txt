@@ -1,0 +1,15 @@
+自动座位表 · Windows 免安装版
+
+1. 已有班级时，先在「自动座位表 → 方案管理」备份班级，再从系统托盘退出 ClassIsland。
+2. 解压本包。若之前已安装过，把旧的 classisland.autoseatingchart 或 AutoSeatingChart 文件夹移出 data/Plugins 留作备份。保留 data/Config。
+3. 将新包中的 classisland.autoseatingchart 整个文件夹复制到 data/Plugins。确认 data/Plugins/classisland.autoseatingchart/manifest.yml 可见。
+4. 启动 ClassIsland，在插件列表确认自动座位表只出现一次且已启用。
+
+在 Windows 上， ClassIsland 2.1.0.1 清理只读安装缓存时可能中断启动。ZIP 只用于解压复制，请勿拖进 CI。若遇到 PluginPackages 下的删除权限错误，退出 CI，把报错中指定的 .cipx 文件移出该目录，再重启检查插件状态。无需清空整个缓存或删除配置。
+
+课前试用
+
+- 在自动座位表设置中录入名单，按教室布局安排座位。轮换计划用尽后会保留最后一期，等老师确认下一份计划。
+- 点名联动需要另行安装 EntertainingIsland。先在两个插件中分别录入相同的虚构名单，在「外观与交互」检查「点名联动」。
+- 点悬浮点名器的「抽一人」或「抽两人」，匹配到的座位会高亮约一秒。重名、缺人或无法唯一匹配时跳过。完全隐藏、正在展开收起或首次公布尚未完成时也会跳过。
+- 联动时会短暂展示全班座次。投屏前请确认课堂是否适合展示姓名，不需要时可关闭联动。
